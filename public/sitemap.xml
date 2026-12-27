@@ -6,6 +6,21 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://somoscursia.nomaddi.com/campus-virtual</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://somoscursia.nomaddi.com/cursos-virtuales</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://somoscursia.nomaddi.com/moodle</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://somoscursia.nomaddi.com/nosotros</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

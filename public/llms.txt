@@ -1,23 +1,21 @@
 # Cursia
 
-> Cursia convierte los programas académicos de instituciones educativas en cursos digitales completos — estructura pedagógica, video, actividades interactivas y evaluaciones — listos para instalar en Moodle. Es una compañía colombiana, unidad de negocio de Nomaddi S.A.S., con sede en Villavicencio (Meta) y trabajo en toda Latinoamérica.
+> Cursia monta campus virtuales de bachillerato para colegios, convierte programas académicos en cursos virtuales completos y configura Moodle para instituciones educativas. Es una compañía colombiana, unidad de negocio de Nomaddi S.A.S., con sede en Villavicencio (Meta) y trabajo en toda Latinoamérica.
 
 Cursia es un servicio de producción "hecho por nosotros", no una plataforma LMS ni un competidor de Moodle: el equipo diseña, produce e implementa cada curso, y el resultado se instala directamente en el Moodle que la institución ya tiene. Fue fundada por Nicolás Moreno (Director de Tecnología y Producto) y Javier Moreno (Director Comercial y de Alianzas Institucionales).
 
 ## Páginas principales
 
-- [Inicio](https://somoscursia.nomaddi.com/): qué hace Cursia, cómo funciona el proceso, planes y precios, preguntas frecuentes.
+- [Inicio](https://somoscursia.nomaddi.com/): qué hace Cursia, sus tres servicios, un curso real y el caso Inandina.
 - [Nosotros](https://somoscursia.nomaddi.com/nosotros): equipo fundador, origen del modelo, relación con Nomaddi S.A.S.
 - [Diagnóstico gratuito](https://somoscursia.nomaddi.com/diagnostico): evaluación de 10 preguntas (menos de 3 minutos) para instituciones que quieren digitalizar su oferta académica.
 - [Recursos](https://somoscursia.nomaddi.com/recursos): casos reales, datos del sector y guías.
 
-## Planes y precios
+## Servicios y precios
 
-Todos los planes incluyen kick-off, estructuración académica, videos educativos, actividades H5P, evaluaciones e integración con Moodle. Precio final ajustado en el diagnóstico según duración y complejidad de cada programa.
-
-- **Inicio**: 4 cursos — $4.200.000 COP ($1.050.000 / curso).
-- **Crecimiento**: 8 cursos — $7.200.000 COP ($900.000 / curso).
-- **Escala**: 12 cursos — $9.600.000 COP ($800.000 / curso) — el de mejor valor por curso.
+- [Campus virtual para colegios](https://somoscursia.nomaddi.com/campus-virtual): bachillerato de 6.° a 11.° y CLEI en un campus con la marca del colegio. Cursia lo monta, lo aloja y le da soporte. Mensualidad por institución, con valor según el caso.
+- [Cursos virtuales a la medida](https://somoscursia.nomaddi.com/cursos-virtuales): $20.000 COP por hora de curso, mínimo 12 horas por curso, sin IVA y sin cobro por estudiante. Piloto de hasta 60 horas por $800.000 COP, una sola vez por institución.
+- [Montaje de Moodle](https://somoscursia.nomaddi.com/moodle): plataforma configurada con la marca de la institución. Se cotiza según el caso.
 
 ## Casos y datos reales
 
@@ -30,7 +28,7 @@ Todos los planes incluyen kick-off, estructuración académica, videos educativo
 
 ## Guías
 
-- [Cuánto cuesta digitalizar un programa académico](https://somoscursia.nomaddi.com/recursos/cuanto-cuesta-digitalizar-un-programa-academico): precios reales y qué determina el costo final.
+- [Cuánto cuesta digitalizar un programa académico](https://somoscursia.nomaddi.com/recursos/cuanto-cuesta-digitalizar-un-programa-academico): $20.000 COP por hora de curso y qué determina el costo final.
 - [Moodle como repositorio vs. experiencia de aprendizaje](https://somoscursia.nomaddi.com/recursos/moodle-repositorio-vs-experiencia-aprendizaje): señales concretas para distinguir un repositorio de PDFs de un curso digital real.
 
 ## Contacto

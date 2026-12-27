@@ -39,9 +39,9 @@
   --grad-soft: linear-gradient(135deg, rgba(48,34,245,0.08) 0%, rgba(41,180,253,0.08) 100%);
 
   /* Typography */
-  --font-display: 'Bricolage Grotesque', 'IBM Plex Sans', system-ui, sans-serif;
-  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-display: 'Inter', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Inter', system-ui, sans-serif;
 
   /* Layout */
   --max-w: 1240px;
